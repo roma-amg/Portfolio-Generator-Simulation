@@ -121,4 +121,4 @@ This project is for educational purposes only. It is not investment advice, a re
 
 ## Author
 
-[Your name] · [LinkedIn profile link]
+Rodje Martinez · [[LinkedIn profile link]](https://www.linkedin.com/in/rodjemartinez/)
